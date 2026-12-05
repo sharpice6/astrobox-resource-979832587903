@@ -22,34 +22,70 @@
   "links": [],
   "downloads": {
     "xmb9": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-m9-35.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-mb10-33.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-10pro-043.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-m11-4179.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-9p-190.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.13.2",
+      "version": "1.16.0",
       "file_name": "downloads/hcr-rw6-100043.bin",
-      "versionCode": 68866
+      "versionCode": 69632,
+      "updatelogs": [
+        {
+          "version": "1.16.0",
+          "content": "1.修复车卡死问题\n2.修复米11丢失存档问题"
+        }
+      ]
     }
   },
   "ext": {
